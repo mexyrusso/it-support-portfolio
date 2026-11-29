@@ -1,0 +1,14 @@
+# Script output
+*.log
+*_results_*.csv
+BulkUserResults_*.csv
+Health_*.txt
+StaleUsers_*.csv
+StaleComputers_*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp

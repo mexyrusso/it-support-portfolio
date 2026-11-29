@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="380" y="32" text-anchor="middle" font-size="20" font-weight="600" fill="#1f2937">Lab Topology — corp.emmalab.local</text>
+
+  <!-- Host / NAT -->
+  <rect x="300" y="55" width="160" height="60" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="380" y="80" text-anchor="middle" font-size="14" font-weight="600" fill="#1e1b4b">Hyper-V Host</text>
+  <text x="380" y="100" text-anchor="middle" font-size="12" fill="#312e81">NAT gateway 10.10.10.1</text>
+  <line x1="380" y1="115" x2="380" y2="160" stroke="#6b7280" stroke-width="2"/>
+  <text x="392" y="142" font-size="11" fill="#6b7280">Internet</text>
+
+  <!-- Switch -->
+  <rect x="180" y="160" width="400" height="44" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="380" y="187" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">Internal vSwitch · 10.10.10.0/24</text>
+
+  <line x1="200" y1="204" x2="130" y2="250" stroke="#6b7280" stroke-width="2"/>
+  <line x1="380" y1="204" x2="380" y2="250" stroke="#6b7280" stroke-width="2"/>
+  <line x1="560" y1="204" x2="630" y2="250" stroke="#6b7280" stroke-width="2"/>
+
+  <!-- DC01 -->
+  <rect x="40" y="250" width="180" height="110" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="130" y="275" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">DC01</text>
+  <text x="130" y="295" text-anchor="middle" font-size="12" fill="#166534">Windows Server 2022</text>
+  <text x="130" y="313" text-anchor="middle" font-size="12" fill="#166534">AD DS · DNS · DHCP</text>
+  <text x="130" y="331" text-anchor="middle" font-size="12" fill="#166534">File shares</text>
+  <text x="130" y="349" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">10.10.10.10 (static)</text>
+
+  <!-- WS01 -->
+  <rect x="290" y="250" width="180" height="110" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="380" y="275" text-anchor="middle" font-size="15" font-weight="700" fill="#0c4a6e">WS01</text>
+  <text x="380" y="295" text-anchor="middle" font-size="12" fill="#075985">Windows 11 Pro</text>
+  <text x="380" y="313" text-anchor="middle" font-size="12" fill="#075985">Domain joined</text>
+  <text x="380" y="349" text-anchor="middle" font-size="12" font-weight="600" fill="#0c4a6e">DHCP .100–.200</text>
+
+  <!-- WS02 -->
+  <rect x="540" y="250" width="180" height="110" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="630" y="275" text-anchor="middle" font-size="15" font-weight="700" fill="#0c4a6e">WS02</text>
+  <text x="630" y="295" text-anchor="middle" font-size="12" fill="#075985">Windows 11 Pro</text>
+  <text x="630" y="313" text-anchor="middle" font-size="12" fill="#075985">Domain joined</text>
+  <text x="630" y="349" text-anchor="middle" font-size="12" font-weight="600" fill="#0c4a6e">DHCP .100–.200</text>
+
+  <text x="380" y="388" text-anchor="middle" font-size="11" fill="#6b7280">Clients use DC01 (10.10.10.10) as their only DNS server · DNS forwarders: 1.1.1.1, 8.8.8.8</text>
+</svg>
